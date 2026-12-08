@@ -1,0 +1,26 @@
+{
+  "selected_characters": 22,
+  "selected_passages": 24,
+  "covered_chapters": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "model": "models/gemini-embedding-001",
+  "vector_dimension": 3072,
+  "estimated_tokens": 2287,
+  "actual_token_usage": null,
+  "remaining_account_quota": null,
+  "successful_embedding_requests_recorded": 24,
+  "successful_model_list_requests_recorded": 2,
+  "quota_errors_recorded": 0,
+  "usage_note": "No token usage metadata returned in this run; remaining account quota was not obtained."
+}

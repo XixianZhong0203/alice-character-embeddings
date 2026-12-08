@@ -1,0 +1,73 @@
+{
+  "metadata": {
+    "rights": "Public domain in the USA.",
+    "identifier": "http://www.gutenberg.org/11",
+    "creator": "Lewis Carroll",
+    "title": "Alice's Adventures in Wonderland",
+    "language": "en",
+    "date": "2008-06-27"
+  },
+  "sha256": "8920c32185106b53e7a87c101b7908193ce1ad00048ee77e0aa60f2fa2dbf4ae",
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "CHAPTER I. Down the Rabbit-Hole",
+      "source": "OEBPS/8620333367427747180_11-h-1.htm.xhtml"
+    },
+    {
+      "chapter": 2,
+      "title": "CHAPTER II. The Pool of Tears",
+      "source": "OEBPS/8620333367427747180_11-h-2.htm.xhtml"
+    },
+    {
+      "chapter": 3,
+      "title": "CHAPTER III. A Caucus-Race and a Long Tale",
+      "source": "OEBPS/8620333367427747180_11-h-3.htm.xhtml"
+    },
+    {
+      "chapter": 4,
+      "title": "CHAPTER IV. The Rabbit Sends in a Little Bill",
+      "source": "OEBPS/8620333367427747180_11-h-4.htm.xhtml"
+    },
+    {
+      "chapter": 5,
+      "title": "CHAPTER V. Advice from a Caterpillar",
+      "source": "OEBPS/8620333367427747180_11-h-5.htm.xhtml"
+    },
+    {
+      "chapter": 6,
+      "title": "CHAPTER VI. Pig and Pepper",
+      "source": "OEBPS/8620333367427747180_11-h-6.htm.xhtml"
+    },
+    {
+      "chapter": 7,
+      "title": "CHAPTER VII. A Mad Tea-Party",
+      "source": "OEBPS/8620333367427747180_11-h-7.htm.xhtml"
+    },
+    {
+      "chapter": 8,
+      "title": "CHAPTER VIII. The Queen’s Croquet-Ground",
+      "source": "OEBPS/8620333367427747180_11-h-8.htm.xhtml"
+    },
+    {
+      "chapter": 9,
+      "title": "CHAPTER IX. The Mock Turtle’s Story",
+      "source": "OEBPS/8620333367427747180_11-h-9.htm.xhtml"
+    },
+    {
+      "chapter": 10,
+      "title": "CHAPTER X. The Lobster Quadrille",
+      "source": "OEBPS/8620333367427747180_11-h-10.htm.xhtml"
+    },
+    {
+      "chapter": 11,
+      "title": "CHAPTER XI. Who Stole the Tarts?",
+      "source": "OEBPS/8620333367427747180_11-h-11.htm.xhtml"
+    },
+    {
+      "chapter": 12,
+      "title": "CHAPTER XII. Alice’s Evidence",
+      "source": "OEBPS/8620333367427747180_11-h-12.htm.xhtml"
+    }
+  ]
+}

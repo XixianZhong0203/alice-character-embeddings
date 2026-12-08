@@ -1,0 +1,3007 @@
+{
+  "model": "models/gemini-embedding-001",
+  "dimension": 3072,
+  "n_characters": 22,
+  "pca_explained_variance_ratio": [
+    0.18871982330327824,
+    0.15202036454016982,
+    0.1256682619722217
+  ],
+  "metrics": {
+    "PCA": {
+      "k": 3,
+      "mean_neighbor_retention": 0.6212121212121212,
+      "trustworthiness": 0.8761140819964349,
+      "pairwise_distance_spearman": 0.7772542300278433,
+      "per_character": [
+        {
+          "name": "Alice",
+          "retention": 0.3333333333333333,
+          "high_dim_neighbors": [
+            {
+              "name": "White Rabbit",
+              "cosine": 0.9790915188271831,
+              "shared_passages": [
+                "c08p011",
+                "c10p051",
+                "c11p001"
+              ]
+            },
+            {
+              "name": "King of Hearts",
+              "cosine": 0.9645017658076757,
+              "shared_passages": [
+                "c08p011",
+                "c11p001"
+              ]
+            },
+            {
+              "name": "Queen of Hearts",
+              "cosine": 0.9640795727413662,
+              "shared_passages": [
+                "c11p001"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Caterpillar",
+            "Knave of Hearts",
+            "King of Hearts"
+          ],
+          "lost": [
+            "White Rabbit",
+            "Queen of Hearts"
+          ],
+          "introduced": [
+            "Caterpillar",
+            "Knave of Hearts"
+          ]
+        },
+        {
+          "name": "White Rabbit",
+          "retention": 0.3333333333333333,
+          "high_dim_neighbors": [
+            {
+              "name": "Alice",
+              "cosine": 0.9790915188271831,
+              "shared_passages": [
+                "c08p011",
+                "c10p051",
+                "c11p001"
+              ]
+            },
+            {
+              "name": "Mock Turtle",
+              "cosine": 0.9719562987287071,
+              "shared_passages": [
+                "c10p051",
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Queen of Hearts",
+              "cosine": 0.9697327423375139,
+              "shared_passages": [
+                "c11p001",
+                "c12p064"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Caterpillar",
+            "Bill",
+            "Mock Turtle"
+          ],
+          "lost": [
+            "Alice",
+            "Queen of Hearts"
+          ],
+          "introduced": [
+            "Caterpillar",
+            "Bill"
+          ]
+        },
+        {
+          "name": "Mouse",
+          "retention": 1.0,
+          "high_dim_neighbors": [
+            {
+              "name": "Bill",
+              "cosine": 0.9506708430841789,
+              "shared_passages": [
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Gryphon",
+              "cosine": 0.9464671599513043,
+              "shared_passages": [
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Mock Turtle",
+              "cosine": 0.944466200725568,
+              "shared_passages": [
+                "c12p064"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Bill",
+            "Gryphon",
+            "Mock Turtle"
+          ],
+          "lost": [],
+          "introduced": []
+        },
+        {
+          "name": "Dodo",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "Alice",
+              "cosine": 0.946088220219621,
+              "shared_passages": [
+                "c02p024"
+              ]
+            },
+            {
+              "name": "Lory",
+              "cosine": 0.9417806643848451,
+              "shared_passages": [
+                "c02p024"
+              ]
+            },
+            {
+              "name": "Eaglet",
+              "cosine": 0.93984859664895,
+              "shared_passages": [
+                "c02p024"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Eaglet",
+            "Lory",
+            "Duck"
+          ],
+          "lost": [
+            "Alice"
+          ],
+          "introduced": [
+            "Duck"
+          ]
+        },
+        {
+          "name": "Duck",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "Dodo",
+              "cosine": 0.9346182139816706,
+              "shared_passages": [
+                "c02p024"
+              ]
+            },
+            {
+              "name": "Eaglet",
+              "cosine": 0.9297025856371179,
+              "shared_passages": [
+                "c02p024"
+              ]
+            },
+            {
+              "name": "Alice",
+              "cosine": 0.9239315352862109,
+              "shared_passages": [
+                "c02p024"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Eaglet",
+            "Dodo",
+            "Lory"
+          ],
+          "lost": [
+            "Alice"
+          ],
+          "introduced": [
+            "Lory"
+          ]
+        },
+        {
+          "name": "Lory",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "Alice",
+              "cosine": 0.958073861615836,
+              "shared_passages": [
+                "c02p024",
+                "c03p002"
+              ]
+            },
+            {
+              "name": "Eaglet",
+              "cosine": 0.9448626253307573,
+              "shared_passages": [
+                "c02p024"
+              ]
+            },
+            {
+              "name": "Dodo",
+              "cosine": 0.9417806643848451,
+              "shared_passages": [
+                "c02p024"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Dodo",
+            "Eaglet",
+            "Duck"
+          ],
+          "lost": [
+            "Alice"
+          ],
+          "introduced": [
+            "Duck"
+          ]
+        },
+        {
+          "name": "Eaglet",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "Lory",
+              "cosine": 0.9448626253307573,
+              "shared_passages": [
+                "c02p024"
+              ]
+            },
+            {
+              "name": "Dodo",
+              "cosine": 0.93984859664895,
+              "shared_passages": [
+                "c02p024"
+              ]
+            },
+            {
+              "name": "Alice",
+              "cosine": 0.9378646341212408,
+              "shared_passages": [
+                "c02p024"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Dodo",
+            "Duck",
+            "Lory"
+          ],
+          "lost": [
+            "Alice"
+          ],
+          "introduced": [
+            "Duck"
+          ]
+        },
+        {
+          "name": "Bill",
+          "retention": 1.0,
+          "high_dim_neighbors": [
+            {
+              "name": "White Rabbit",
+              "cosine": 0.9686814131512668,
+              "shared_passages": [
+                "c04p027",
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Mock Turtle",
+              "cosine": 0.951269870965506,
+              "shared_passages": [
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Mouse",
+              "cosine": 0.9506708430841789,
+              "shared_passages": [
+                "c12p064"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Mouse",
+            "White Rabbit",
+            "Mock Turtle"
+          ],
+          "lost": [],
+          "introduced": []
+        },
+        {
+          "name": "Caterpillar",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "Mock Turtle",
+              "cosine": 0.9507296271462745,
+              "shared_passages": [
+                "c10p051"
+              ]
+            },
+            {
+              "name": "Alice",
+              "cosine": 0.9417344549885331,
+              "shared_passages": [
+                "c10p051"
+              ]
+            },
+            {
+              "name": "White Rabbit",
+              "cosine": 0.9363231799896543,
+              "shared_passages": [
+                "c10p051"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "White Rabbit",
+            "Knave of Hearts",
+            "Alice"
+          ],
+          "lost": [
+            "Mock Turtle"
+          ],
+          "introduced": [
+            "Knave of Hearts"
+          ]
+        },
+        {
+          "name": "Duchess",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "Queen of Hearts",
+              "cosine": 0.9817439470524949,
+              "shared_passages": [
+                "c06p002",
+                "c06p043",
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Cook",
+              "cosine": 0.9539125701576339,
+              "shared_passages": [
+                "c06p043"
+              ]
+            },
+            {
+              "name": "King of Hearts",
+              "cosine": 0.952747065198494,
+              "shared_passages": [
+                "c08p071"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "King of Hearts",
+            "Queen of Hearts",
+            "Knave of Hearts"
+          ],
+          "lost": [
+            "Cook"
+          ],
+          "introduced": [
+            "Knave of Hearts"
+          ]
+        },
+        {
+          "name": "Cheshire Cat",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "Hatter",
+              "cosine": 0.9381035652531726,
+              "shared_passages": [
+                "c06p058"
+              ]
+            },
+            {
+              "name": "Duchess",
+              "cosine": 0.9361605912518911,
+              "shared_passages": [
+                "c08p071"
+              ]
+            },
+            {
+              "name": "March Hare",
+              "cosine": 0.9351011744791929,
+              "shared_passages": [
+                "c06p058"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Hatter",
+            "Dormouse",
+            "March Hare"
+          ],
+          "lost": [
+            "Duchess"
+          ],
+          "introduced": [
+            "Dormouse"
+          ]
+        },
+        {
+          "name": "Hatter",
+          "retention": 1.0,
+          "high_dim_neighbors": [
+            {
+              "name": "March Hare",
+              "cosine": 0.9840938978051729,
+              "shared_passages": [
+                "c06p058",
+                "c07p001"
+              ]
+            },
+            {
+              "name": "Cheshire Cat",
+              "cosine": 0.9381035652531726,
+              "shared_passages": [
+                "c06p058"
+              ]
+            },
+            {
+              "name": "Dormouse",
+              "cosine": 0.9374642664038099,
+              "shared_passages": [
+                "c07p001"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Cheshire Cat",
+            "Dormouse",
+            "March Hare"
+          ],
+          "lost": [],
+          "introduced": []
+        },
+        {
+          "name": "March Hare",
+          "retention": 0.3333333333333333,
+          "high_dim_neighbors": [
+            {
+              "name": "Hatter",
+              "cosine": 0.9840938978051729,
+              "shared_passages": [
+                "c06p058",
+                "c07p001"
+              ]
+            },
+            {
+              "name": "Queen of Hearts",
+              "cosine": 0.9516806404643712,
+              "shared_passages": [
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Gryphon",
+              "cosine": 0.948744959466296,
+              "shared_passages": [
+                "c12p064"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Dormouse",
+            "Hatter",
+            "Cook"
+          ],
+          "lost": [
+            "Queen of Hearts",
+            "Gryphon"
+          ],
+          "introduced": [
+            "Dormouse",
+            "Cook"
+          ]
+        },
+        {
+          "name": "Dormouse",
+          "retention": 1.0,
+          "high_dim_neighbors": [
+            {
+              "name": "March Hare",
+              "cosine": 0.946126597714187,
+              "shared_passages": [
+                "c07p001"
+              ]
+            },
+            {
+              "name": "Cook",
+              "cosine": 0.9415729550536303,
+              "shared_passages": [
+                "c11p072"
+              ]
+            },
+            {
+              "name": "Hatter",
+              "cosine": 0.9374642664038099,
+              "shared_passages": [
+                "c07p001"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "March Hare",
+            "Hatter",
+            "Cook"
+          ],
+          "lost": [],
+          "introduced": []
+        },
+        {
+          "name": "Queen of Hearts",
+          "retention": 0.3333333333333333,
+          "high_dim_neighbors": [
+            {
+              "name": "Duchess",
+              "cosine": 0.9817439470524949,
+              "shared_passages": [
+                "c06p002",
+                "c06p043",
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Gryphon",
+              "cosine": 0.9717999657618616,
+              "shared_passages": [
+                "c09p043",
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Mock Turtle",
+              "cosine": 0.9706844200164624,
+              "shared_passages": [
+                "c09p043",
+                "c12p064"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Knave of Hearts",
+            "Duchess",
+            "Caterpillar"
+          ],
+          "lost": [
+            "Gryphon",
+            "Mock Turtle"
+          ],
+          "introduced": [
+            "Knave of Hearts",
+            "Caterpillar"
+          ]
+        },
+        {
+          "name": "King of Hearts",
+          "retention": 0.3333333333333333,
+          "high_dim_neighbors": [
+            {
+              "name": "Knave of Hearts",
+              "cosine": 0.9900609355782519,
+              "shared_passages": [
+                "c08p011",
+                "c11p001",
+                "c12p045"
+              ]
+            },
+            {
+              "name": "White Rabbit",
+              "cosine": 0.9648295500889804,
+              "shared_passages": [
+                "c08p011",
+                "c11p001"
+              ]
+            },
+            {
+              "name": "Alice",
+              "cosine": 0.9645017658076757,
+              "shared_passages": [
+                "c08p011",
+                "c11p001"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Cook",
+            "Knave of Hearts",
+            "Duchess"
+          ],
+          "lost": [
+            "White Rabbit",
+            "Alice"
+          ],
+          "introduced": [
+            "Cook",
+            "Duchess"
+          ]
+        },
+        {
+          "name": "Knave of Hearts",
+          "retention": 0.3333333333333333,
+          "high_dim_neighbors": [
+            {
+              "name": "King of Hearts",
+              "cosine": 0.9900609355782519,
+              "shared_passages": [
+                "c08p011",
+                "c11p001",
+                "c12p045"
+              ]
+            },
+            {
+              "name": "White Rabbit",
+              "cosine": 0.9646886634667899,
+              "shared_passages": [
+                "c08p011",
+                "c11p001"
+              ]
+            },
+            {
+              "name": "Alice",
+              "cosine": 0.9624652733028669,
+              "shared_passages": [
+                "c08p011",
+                "c11p001"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "King of Hearts",
+            "Caterpillar",
+            "Queen of Hearts"
+          ],
+          "lost": [
+            "White Rabbit",
+            "Alice"
+          ],
+          "introduced": [
+            "Caterpillar",
+            "Queen of Hearts"
+          ]
+        },
+        {
+          "name": "Gryphon",
+          "retention": 0.3333333333333333,
+          "high_dim_neighbors": [
+            {
+              "name": "Mock Turtle",
+              "cosine": 0.9853962795415978,
+              "shared_passages": [
+                "c09p043",
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Queen of Hearts",
+              "cosine": 0.9717999657618616,
+              "shared_passages": [
+                "c09p043",
+                "c12p064"
+              ]
+            },
+            {
+              "name": "White Rabbit",
+              "cosine": 0.9516991442534063,
+              "shared_passages": [
+                "c12p064"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Mock Turtle",
+            "Mouse",
+            "Bill"
+          ],
+          "lost": [
+            "Queen of Hearts",
+            "White Rabbit"
+          ],
+          "introduced": [
+            "Mouse",
+            "Bill"
+          ]
+        },
+        {
+          "name": "Mock Turtle",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "Gryphon",
+              "cosine": 0.9853962795415978,
+              "shared_passages": [
+                "c09p043",
+                "c12p064"
+              ]
+            },
+            {
+              "name": "White Rabbit",
+              "cosine": 0.9719562987287071,
+              "shared_passages": [
+                "c10p051",
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Queen of Hearts",
+              "cosine": 0.9706844200164624,
+              "shared_passages": [
+                "c09p043",
+                "c12p064"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Gryphon",
+            "White Rabbit",
+            "Mouse"
+          ],
+          "lost": [
+            "Queen of Hearts"
+          ],
+          "introduced": [
+            "Mouse"
+          ]
+        },
+        {
+          "name": "Cook",
+          "retention": 0.3333333333333333,
+          "high_dim_neighbors": [
+            {
+              "name": "Duchess",
+              "cosine": 0.9539125701576339,
+              "shared_passages": [
+                "c06p043"
+              ]
+            },
+            {
+              "name": "Queen of Hearts",
+              "cosine": 0.9451954032544739,
+              "shared_passages": [
+                "c06p043"
+              ]
+            },
+            {
+              "name": "Dormouse",
+              "cosine": 0.9415729550536303,
+              "shared_passages": [
+                "c11p072"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "King of Hearts",
+            "Knave of Hearts",
+            "Duchess"
+          ],
+          "lost": [
+            "Queen of Hearts",
+            "Dormouse"
+          ],
+          "introduced": [
+            "King of Hearts",
+            "Knave of Hearts"
+          ]
+        },
+        {
+          "name": "Fish-Footman",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "Duchess",
+              "cosine": 0.9524359405333301,
+              "shared_passages": [
+                "c06p002"
+              ]
+            },
+            {
+              "name": "Queen of Hearts",
+              "cosine": 0.9466066782914234,
+              "shared_passages": [
+                "c06p002"
+              ]
+            },
+            {
+              "name": "Alice",
+              "cosine": 0.9431170750473813,
+              "shared_passages": [
+                "c06p004"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Duchess",
+            "King of Hearts",
+            "Queen of Hearts"
+          ],
+          "lost": [
+            "Alice"
+          ],
+          "introduced": [
+            "King of Hearts"
+          ]
+        },
+        {
+          "name": "Frog-Footman",
+          "retention": 1.0,
+          "high_dim_neighbors": [
+            {
+              "name": "Fish-Footman",
+              "cosine": 0.9409062520981581,
+              "shared_passages": [
+                "c06p002"
+              ]
+            },
+            {
+              "name": "Duchess",
+              "cosine": 0.9267400903364508,
+              "shared_passages": [
+                "c06p002"
+              ]
+            },
+            {
+              "name": "Queen of Hearts",
+              "cosine": 0.91777377258089,
+              "shared_passages": [
+                "c06p002"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Fish-Footman",
+            "Duchess",
+            "Queen of Hearts"
+          ],
+          "lost": [],
+          "introduced": []
+        }
+      ]
+    },
+    "UMAP": {
+      "k": 3,
+      "mean_neighbor_retention": 0.6515151515151515,
+      "trustworthiness": 0.9090909090909091,
+      "pairwise_distance_spearman": 0.6523287057769818,
+      "per_character": [
+        {
+          "name": "Alice",
+          "retention": 0.3333333333333333,
+          "high_dim_neighbors": [
+            {
+              "name": "White Rabbit",
+              "cosine": 0.9790915188271831,
+              "shared_passages": [
+                "c08p011",
+                "c10p051",
+                "c11p001"
+              ]
+            },
+            {
+              "name": "King of Hearts",
+              "cosine": 0.9645017658076757,
+              "shared_passages": [
+                "c08p011",
+                "c11p001"
+              ]
+            },
+            {
+              "name": "Queen of Hearts",
+              "cosine": 0.9640795727413662,
+              "shared_passages": [
+                "c11p001"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Caterpillar",
+            "White Rabbit",
+            "Dodo"
+          ],
+          "lost": [
+            "King of Hearts",
+            "Queen of Hearts"
+          ],
+          "introduced": [
+            "Caterpillar",
+            "Dodo"
+          ]
+        },
+        {
+          "name": "White Rabbit",
+          "retention": 0.3333333333333333,
+          "high_dim_neighbors": [
+            {
+              "name": "Alice",
+              "cosine": 0.9790915188271831,
+              "shared_passages": [
+                "c08p011",
+                "c10p051",
+                "c11p001"
+              ]
+            },
+            {
+              "name": "Mock Turtle",
+              "cosine": 0.9719562987287071,
+              "shared_passages": [
+                "c10p051",
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Queen of Hearts",
+              "cosine": 0.9697327423375139,
+              "shared_passages": [
+                "c11p001",
+                "c12p064"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Caterpillar",
+            "Bill",
+            "Alice"
+          ],
+          "lost": [
+            "Mock Turtle",
+            "Queen of Hearts"
+          ],
+          "introduced": [
+            "Caterpillar",
+            "Bill"
+          ]
+        },
+        {
+          "name": "Mouse",
+          "retention": 1.0,
+          "high_dim_neighbors": [
+            {
+              "name": "Bill",
+              "cosine": 0.9506708430841789,
+              "shared_passages": [
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Gryphon",
+              "cosine": 0.9464671599513043,
+              "shared_passages": [
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Mock Turtle",
+              "cosine": 0.944466200725568,
+              "shared_passages": [
+                "c12p064"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Bill",
+            "Gryphon",
+            "Mock Turtle"
+          ],
+          "lost": [],
+          "introduced": []
+        },
+        {
+          "name": "Dodo",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "Alice",
+              "cosine": 0.946088220219621,
+              "shared_passages": [
+                "c02p024"
+              ]
+            },
+            {
+              "name": "Lory",
+              "cosine": 0.9417806643848451,
+              "shared_passages": [
+                "c02p024"
+              ]
+            },
+            {
+              "name": "Eaglet",
+              "cosine": 0.93984859664895,
+              "shared_passages": [
+                "c02p024"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Lory",
+            "Duck",
+            "Eaglet"
+          ],
+          "lost": [
+            "Alice"
+          ],
+          "introduced": [
+            "Duck"
+          ]
+        },
+        {
+          "name": "Duck",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "Dodo",
+              "cosine": 0.9346182139816706,
+              "shared_passages": [
+                "c02p024"
+              ]
+            },
+            {
+              "name": "Eaglet",
+              "cosine": 0.9297025856371179,
+              "shared_passages": [
+                "c02p024"
+              ]
+            },
+            {
+              "name": "Alice",
+              "cosine": 0.9239315352862109,
+              "shared_passages": [
+                "c02p024"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Dodo",
+            "Eaglet",
+            "Lory"
+          ],
+          "lost": [
+            "Alice"
+          ],
+          "introduced": [
+            "Lory"
+          ]
+        },
+        {
+          "name": "Lory",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "Alice",
+              "cosine": 0.958073861615836,
+              "shared_passages": [
+                "c02p024",
+                "c03p002"
+              ]
+            },
+            {
+              "name": "Eaglet",
+              "cosine": 0.9448626253307573,
+              "shared_passages": [
+                "c02p024"
+              ]
+            },
+            {
+              "name": "Dodo",
+              "cosine": 0.9417806643848451,
+              "shared_passages": [
+                "c02p024"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Dodo",
+            "Eaglet",
+            "Duck"
+          ],
+          "lost": [
+            "Alice"
+          ],
+          "introduced": [
+            "Duck"
+          ]
+        },
+        {
+          "name": "Eaglet",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "Lory",
+              "cosine": 0.9448626253307573,
+              "shared_passages": [
+                "c02p024"
+              ]
+            },
+            {
+              "name": "Dodo",
+              "cosine": 0.93984859664895,
+              "shared_passages": [
+                "c02p024"
+              ]
+            },
+            {
+              "name": "Alice",
+              "cosine": 0.9378646341212408,
+              "shared_passages": [
+                "c02p024"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Lory",
+            "Duck",
+            "Dodo"
+          ],
+          "lost": [
+            "Alice"
+          ],
+          "introduced": [
+            "Duck"
+          ]
+        },
+        {
+          "name": "Bill",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "White Rabbit",
+              "cosine": 0.9686814131512668,
+              "shared_passages": [
+                "c04p027",
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Mock Turtle",
+              "cosine": 0.951269870965506,
+              "shared_passages": [
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Mouse",
+              "cosine": 0.9506708430841789,
+              "shared_passages": [
+                "c12p064"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Mouse",
+            "White Rabbit",
+            "Queen of Hearts"
+          ],
+          "lost": [
+            "Mock Turtle"
+          ],
+          "introduced": [
+            "Queen of Hearts"
+          ]
+        },
+        {
+          "name": "Caterpillar",
+          "retention": 1.0,
+          "high_dim_neighbors": [
+            {
+              "name": "Mock Turtle",
+              "cosine": 0.9507296271462745,
+              "shared_passages": [
+                "c10p051"
+              ]
+            },
+            {
+              "name": "Alice",
+              "cosine": 0.9417344549885331,
+              "shared_passages": [
+                "c10p051"
+              ]
+            },
+            {
+              "name": "White Rabbit",
+              "cosine": 0.9363231799896543,
+              "shared_passages": [
+                "c10p051"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "White Rabbit",
+            "Mock Turtle",
+            "Alice"
+          ],
+          "lost": [],
+          "introduced": []
+        },
+        {
+          "name": "Duchess",
+          "retention": 0.3333333333333333,
+          "high_dim_neighbors": [
+            {
+              "name": "Queen of Hearts",
+              "cosine": 0.9817439470524949,
+              "shared_passages": [
+                "c06p002",
+                "c06p043",
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Cook",
+              "cosine": 0.9539125701576339,
+              "shared_passages": [
+                "c06p043"
+              ]
+            },
+            {
+              "name": "King of Hearts",
+              "cosine": 0.952747065198494,
+              "shared_passages": [
+                "c08p071"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Fish-Footman",
+            "Cook",
+            "Frog-Footman"
+          ],
+          "lost": [
+            "Queen of Hearts",
+            "King of Hearts"
+          ],
+          "introduced": [
+            "Fish-Footman",
+            "Frog-Footman"
+          ]
+        },
+        {
+          "name": "Cheshire Cat",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "Hatter",
+              "cosine": 0.9381035652531726,
+              "shared_passages": [
+                "c06p058"
+              ]
+            },
+            {
+              "name": "Duchess",
+              "cosine": 0.9361605912518911,
+              "shared_passages": [
+                "c08p071"
+              ]
+            },
+            {
+              "name": "March Hare",
+              "cosine": 0.9351011744791929,
+              "shared_passages": [
+                "c06p058"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Hatter",
+            "Dormouse",
+            "March Hare"
+          ],
+          "lost": [
+            "Duchess"
+          ],
+          "introduced": [
+            "Dormouse"
+          ]
+        },
+        {
+          "name": "Hatter",
+          "retention": 1.0,
+          "high_dim_neighbors": [
+            {
+              "name": "March Hare",
+              "cosine": 0.9840938978051729,
+              "shared_passages": [
+                "c06p058",
+                "c07p001"
+              ]
+            },
+            {
+              "name": "Cheshire Cat",
+              "cosine": 0.9381035652531726,
+              "shared_passages": [
+                "c06p058"
+              ]
+            },
+            {
+              "name": "Dormouse",
+              "cosine": 0.9374642664038099,
+              "shared_passages": [
+                "c07p001"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Dormouse",
+            "Cheshire Cat",
+            "March Hare"
+          ],
+          "lost": [],
+          "introduced": []
+        },
+        {
+          "name": "March Hare",
+          "retention": 0.3333333333333333,
+          "high_dim_neighbors": [
+            {
+              "name": "Hatter",
+              "cosine": 0.9840938978051729,
+              "shared_passages": [
+                "c06p058",
+                "c07p001"
+              ]
+            },
+            {
+              "name": "Queen of Hearts",
+              "cosine": 0.9516806404643712,
+              "shared_passages": [
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Gryphon",
+              "cosine": 0.948744959466296,
+              "shared_passages": [
+                "c12p064"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Dormouse",
+            "Hatter",
+            "Cheshire Cat"
+          ],
+          "lost": [
+            "Queen of Hearts",
+            "Gryphon"
+          ],
+          "introduced": [
+            "Dormouse",
+            "Cheshire Cat"
+          ]
+        },
+        {
+          "name": "Dormouse",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "March Hare",
+              "cosine": 0.946126597714187,
+              "shared_passages": [
+                "c07p001"
+              ]
+            },
+            {
+              "name": "Cook",
+              "cosine": 0.9415729550536303,
+              "shared_passages": [
+                "c11p072"
+              ]
+            },
+            {
+              "name": "Hatter",
+              "cosine": 0.9374642664038099,
+              "shared_passages": [
+                "c07p001"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Hatter",
+            "Cheshire Cat",
+            "March Hare"
+          ],
+          "lost": [
+            "Cook"
+          ],
+          "introduced": [
+            "Cheshire Cat"
+          ]
+        },
+        {
+          "name": "Queen of Hearts",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "Duchess",
+              "cosine": 0.9817439470524949,
+              "shared_passages": [
+                "c06p002",
+                "c06p043",
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Gryphon",
+              "cosine": 0.9717999657618616,
+              "shared_passages": [
+                "c09p043",
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Mock Turtle",
+              "cosine": 0.9706844200164624,
+              "shared_passages": [
+                "c09p043",
+                "c12p064"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Cook",
+            "Duchess",
+            "Gryphon"
+          ],
+          "lost": [
+            "Mock Turtle"
+          ],
+          "introduced": [
+            "Cook"
+          ]
+        },
+        {
+          "name": "King of Hearts",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "Knave of Hearts",
+              "cosine": 0.9900609355782519,
+              "shared_passages": [
+                "c08p011",
+                "c11p001",
+                "c12p045"
+              ]
+            },
+            {
+              "name": "White Rabbit",
+              "cosine": 0.9648295500889804,
+              "shared_passages": [
+                "c08p011",
+                "c11p001"
+              ]
+            },
+            {
+              "name": "Alice",
+              "cosine": 0.9645017658076757,
+              "shared_passages": [
+                "c08p011",
+                "c11p001"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Knave of Hearts",
+            "Queen of Hearts",
+            "White Rabbit"
+          ],
+          "lost": [
+            "Alice"
+          ],
+          "introduced": [
+            "Queen of Hearts"
+          ]
+        },
+        {
+          "name": "Knave of Hearts",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "King of Hearts",
+              "cosine": 0.9900609355782519,
+              "shared_passages": [
+                "c08p011",
+                "c11p001",
+                "c12p045"
+              ]
+            },
+            {
+              "name": "White Rabbit",
+              "cosine": 0.9646886634667899,
+              "shared_passages": [
+                "c08p011",
+                "c11p001"
+              ]
+            },
+            {
+              "name": "Alice",
+              "cosine": 0.9624652733028669,
+              "shared_passages": [
+                "c08p011",
+                "c11p001"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "King of Hearts",
+            "White Rabbit",
+            "Bill"
+          ],
+          "lost": [
+            "Alice"
+          ],
+          "introduced": [
+            "Bill"
+          ]
+        },
+        {
+          "name": "Gryphon",
+          "retention": 0.3333333333333333,
+          "high_dim_neighbors": [
+            {
+              "name": "Mock Turtle",
+              "cosine": 0.9853962795415978,
+              "shared_passages": [
+                "c09p043",
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Queen of Hearts",
+              "cosine": 0.9717999657618616,
+              "shared_passages": [
+                "c09p043",
+                "c12p064"
+              ]
+            },
+            {
+              "name": "White Rabbit",
+              "cosine": 0.9516991442534063,
+              "shared_passages": [
+                "c12p064"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Mock Turtle",
+            "Mouse",
+            "March Hare"
+          ],
+          "lost": [
+            "Queen of Hearts",
+            "White Rabbit"
+          ],
+          "introduced": [
+            "Mouse",
+            "March Hare"
+          ]
+        },
+        {
+          "name": "Mock Turtle",
+          "retention": 0.3333333333333333,
+          "high_dim_neighbors": [
+            {
+              "name": "Gryphon",
+              "cosine": 0.9853962795415978,
+              "shared_passages": [
+                "c09p043",
+                "c12p064"
+              ]
+            },
+            {
+              "name": "White Rabbit",
+              "cosine": 0.9719562987287071,
+              "shared_passages": [
+                "c10p051",
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Queen of Hearts",
+              "cosine": 0.9706844200164624,
+              "shared_passages": [
+                "c09p043",
+                "c12p064"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Caterpillar",
+            "Gryphon",
+            "Mouse"
+          ],
+          "lost": [
+            "White Rabbit",
+            "Queen of Hearts"
+          ],
+          "introduced": [
+            "Caterpillar",
+            "Mouse"
+          ]
+        },
+        {
+          "name": "Cook",
+          "retention": 1.0,
+          "high_dim_neighbors": [
+            {
+              "name": "Duchess",
+              "cosine": 0.9539125701576339,
+              "shared_passages": [
+                "c06p043"
+              ]
+            },
+            {
+              "name": "Queen of Hearts",
+              "cosine": 0.9451954032544739,
+              "shared_passages": [
+                "c06p043"
+              ]
+            },
+            {
+              "name": "Dormouse",
+              "cosine": 0.9415729550536303,
+              "shared_passages": [
+                "c11p072"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Duchess",
+            "Queen of Hearts",
+            "Dormouse"
+          ],
+          "lost": [],
+          "introduced": []
+        },
+        {
+          "name": "Fish-Footman",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "Duchess",
+              "cosine": 0.9524359405333301,
+              "shared_passages": [
+                "c06p002"
+              ]
+            },
+            {
+              "name": "Queen of Hearts",
+              "cosine": 0.9466066782914234,
+              "shared_passages": [
+                "c06p002"
+              ]
+            },
+            {
+              "name": "Alice",
+              "cosine": 0.9431170750473813,
+              "shared_passages": [
+                "c06p004"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Frog-Footman",
+            "Duchess",
+            "Queen of Hearts"
+          ],
+          "lost": [
+            "Alice"
+          ],
+          "introduced": [
+            "Frog-Footman"
+          ]
+        },
+        {
+          "name": "Frog-Footman",
+          "retention": 1.0,
+          "high_dim_neighbors": [
+            {
+              "name": "Fish-Footman",
+              "cosine": 0.9409062520981581,
+              "shared_passages": [
+                "c06p002"
+              ]
+            },
+            {
+              "name": "Duchess",
+              "cosine": 0.9267400903364508,
+              "shared_passages": [
+                "c06p002"
+              ]
+            },
+            {
+              "name": "Queen of Hearts",
+              "cosine": 0.91777377258089,
+              "shared_passages": [
+                "c06p002"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Fish-Footman",
+            "Duchess",
+            "Queen of Hearts"
+          ],
+          "lost": [],
+          "introduced": []
+        }
+      ]
+    },
+    "PCA radial sphere": {
+      "k": 3,
+      "mean_neighbor_retention": 0.46969696969696967,
+      "trustworthiness": 0.8146167557932265,
+      "pairwise_distance_spearman": 0.49880352031776315,
+      "per_character": [
+        {
+          "name": "Alice",
+          "retention": 0.0,
+          "high_dim_neighbors": [
+            {
+              "name": "White Rabbit",
+              "cosine": 0.9790915188271831,
+              "shared_passages": [
+                "c08p011",
+                "c10p051",
+                "c11p001"
+              ]
+            },
+            {
+              "name": "King of Hearts",
+              "cosine": 0.9645017658076757,
+              "shared_passages": [
+                "c08p011",
+                "c11p001"
+              ]
+            },
+            {
+              "name": "Queen of Hearts",
+              "cosine": 0.9640795727413662,
+              "shared_passages": [
+                "c11p001"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Lory",
+            "Dodo",
+            "Eaglet"
+          ],
+          "lost": [
+            "White Rabbit",
+            "King of Hearts",
+            "Queen of Hearts"
+          ],
+          "introduced": [
+            "Lory",
+            "Dodo",
+            "Eaglet"
+          ]
+        },
+        {
+          "name": "White Rabbit",
+          "retention": 0.3333333333333333,
+          "high_dim_neighbors": [
+            {
+              "name": "Alice",
+              "cosine": 0.9790915188271831,
+              "shared_passages": [
+                "c08p011",
+                "c10p051",
+                "c11p001"
+              ]
+            },
+            {
+              "name": "Mock Turtle",
+              "cosine": 0.9719562987287071,
+              "shared_passages": [
+                "c10p051",
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Queen of Hearts",
+              "cosine": 0.9697327423375139,
+              "shared_passages": [
+                "c11p001",
+                "c12p064"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Mock Turtle",
+            "Gryphon",
+            "Caterpillar"
+          ],
+          "lost": [
+            "Alice",
+            "Queen of Hearts"
+          ],
+          "introduced": [
+            "Gryphon",
+            "Caterpillar"
+          ]
+        },
+        {
+          "name": "Mouse",
+          "retention": 1.0,
+          "high_dim_neighbors": [
+            {
+              "name": "Bill",
+              "cosine": 0.9506708430841789,
+              "shared_passages": [
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Gryphon",
+              "cosine": 0.9464671599513043,
+              "shared_passages": [
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Mock Turtle",
+              "cosine": 0.944466200725568,
+              "shared_passages": [
+                "c12p064"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Bill",
+            "Gryphon",
+            "Mock Turtle"
+          ],
+          "lost": [],
+          "introduced": []
+        },
+        {
+          "name": "Dodo",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "Alice",
+              "cosine": 0.946088220219621,
+              "shared_passages": [
+                "c02p024"
+              ]
+            },
+            {
+              "name": "Lory",
+              "cosine": 0.9417806643848451,
+              "shared_passages": [
+                "c02p024"
+              ]
+            },
+            {
+              "name": "Eaglet",
+              "cosine": 0.93984859664895,
+              "shared_passages": [
+                "c02p024"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Lory",
+            "Eaglet",
+            "Duck"
+          ],
+          "lost": [
+            "Alice"
+          ],
+          "introduced": [
+            "Duck"
+          ]
+        },
+        {
+          "name": "Duck",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "Dodo",
+              "cosine": 0.9346182139816706,
+              "shared_passages": [
+                "c02p024"
+              ]
+            },
+            {
+              "name": "Eaglet",
+              "cosine": 0.9297025856371179,
+              "shared_passages": [
+                "c02p024"
+              ]
+            },
+            {
+              "name": "Alice",
+              "cosine": 0.9239315352862109,
+              "shared_passages": [
+                "c02p024"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Eaglet",
+            "Dodo",
+            "Lory"
+          ],
+          "lost": [
+            "Alice"
+          ],
+          "introduced": [
+            "Lory"
+          ]
+        },
+        {
+          "name": "Lory",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "Alice",
+              "cosine": 0.958073861615836,
+              "shared_passages": [
+                "c02p024",
+                "c03p002"
+              ]
+            },
+            {
+              "name": "Eaglet",
+              "cosine": 0.9448626253307573,
+              "shared_passages": [
+                "c02p024"
+              ]
+            },
+            {
+              "name": "Dodo",
+              "cosine": 0.9417806643848451,
+              "shared_passages": [
+                "c02p024"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Dodo",
+            "Eaglet",
+            "Duck"
+          ],
+          "lost": [
+            "Alice"
+          ],
+          "introduced": [
+            "Duck"
+          ]
+        },
+        {
+          "name": "Eaglet",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "Lory",
+              "cosine": 0.9448626253307573,
+              "shared_passages": [
+                "c02p024"
+              ]
+            },
+            {
+              "name": "Dodo",
+              "cosine": 0.93984859664895,
+              "shared_passages": [
+                "c02p024"
+              ]
+            },
+            {
+              "name": "Alice",
+              "cosine": 0.9378646341212408,
+              "shared_passages": [
+                "c02p024"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Dodo",
+            "Lory",
+            "Duck"
+          ],
+          "lost": [
+            "Alice"
+          ],
+          "introduced": [
+            "Duck"
+          ]
+        },
+        {
+          "name": "Bill",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "White Rabbit",
+              "cosine": 0.9686814131512668,
+              "shared_passages": [
+                "c04p027",
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Mock Turtle",
+              "cosine": 0.951269870965506,
+              "shared_passages": [
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Mouse",
+              "cosine": 0.9506708430841789,
+              "shared_passages": [
+                "c12p064"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Mouse",
+            "Gryphon",
+            "Mock Turtle"
+          ],
+          "lost": [
+            "White Rabbit"
+          ],
+          "introduced": [
+            "Gryphon"
+          ]
+        },
+        {
+          "name": "Caterpillar",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "Mock Turtle",
+              "cosine": 0.9507296271462745,
+              "shared_passages": [
+                "c10p051"
+              ]
+            },
+            {
+              "name": "Alice",
+              "cosine": 0.9417344549885331,
+              "shared_passages": [
+                "c10p051"
+              ]
+            },
+            {
+              "name": "White Rabbit",
+              "cosine": 0.9363231799896543,
+              "shared_passages": [
+                "c10p051"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "White Rabbit",
+            "Mock Turtle",
+            "Gryphon"
+          ],
+          "lost": [
+            "Alice"
+          ],
+          "introduced": [
+            "Gryphon"
+          ]
+        },
+        {
+          "name": "Duchess",
+          "retention": 0.3333333333333333,
+          "high_dim_neighbors": [
+            {
+              "name": "Queen of Hearts",
+              "cosine": 0.9817439470524949,
+              "shared_passages": [
+                "c06p002",
+                "c06p043",
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Cook",
+              "cosine": 0.9539125701576339,
+              "shared_passages": [
+                "c06p043"
+              ]
+            },
+            {
+              "name": "King of Hearts",
+              "cosine": 0.952747065198494,
+              "shared_passages": [
+                "c08p071"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "King of Hearts",
+            "Fish-Footman",
+            "Frog-Footman"
+          ],
+          "lost": [
+            "Queen of Hearts",
+            "Cook"
+          ],
+          "introduced": [
+            "Fish-Footman",
+            "Frog-Footman"
+          ]
+        },
+        {
+          "name": "Cheshire Cat",
+          "retention": 0.3333333333333333,
+          "high_dim_neighbors": [
+            {
+              "name": "Hatter",
+              "cosine": 0.9381035652531726,
+              "shared_passages": [
+                "c06p058"
+              ]
+            },
+            {
+              "name": "Duchess",
+              "cosine": 0.9361605912518911,
+              "shared_passages": [
+                "c08p071"
+              ]
+            },
+            {
+              "name": "March Hare",
+              "cosine": 0.9351011744791929,
+              "shared_passages": [
+                "c06p058"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Cook",
+            "Hatter",
+            "Dormouse"
+          ],
+          "lost": [
+            "Duchess",
+            "March Hare"
+          ],
+          "introduced": [
+            "Cook",
+            "Dormouse"
+          ]
+        },
+        {
+          "name": "Hatter",
+          "retention": 1.0,
+          "high_dim_neighbors": [
+            {
+              "name": "March Hare",
+              "cosine": 0.9840938978051729,
+              "shared_passages": [
+                "c06p058",
+                "c07p001"
+              ]
+            },
+            {
+              "name": "Cheshire Cat",
+              "cosine": 0.9381035652531726,
+              "shared_passages": [
+                "c06p058"
+              ]
+            },
+            {
+              "name": "Dormouse",
+              "cosine": 0.9374642664038099,
+              "shared_passages": [
+                "c07p001"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Dormouse",
+            "Cheshire Cat",
+            "March Hare"
+          ],
+          "lost": [],
+          "introduced": []
+        },
+        {
+          "name": "March Hare",
+          "retention": 0.3333333333333333,
+          "high_dim_neighbors": [
+            {
+              "name": "Hatter",
+              "cosine": 0.9840938978051729,
+              "shared_passages": [
+                "c06p058",
+                "c07p001"
+              ]
+            },
+            {
+              "name": "Queen of Hearts",
+              "cosine": 0.9516806404643712,
+              "shared_passages": [
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Gryphon",
+              "cosine": 0.948744959466296,
+              "shared_passages": [
+                "c12p064"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Dormouse",
+            "Hatter",
+            "Cheshire Cat"
+          ],
+          "lost": [
+            "Queen of Hearts",
+            "Gryphon"
+          ],
+          "introduced": [
+            "Dormouse",
+            "Cheshire Cat"
+          ]
+        },
+        {
+          "name": "Dormouse",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "March Hare",
+              "cosine": 0.946126597714187,
+              "shared_passages": [
+                "c07p001"
+              ]
+            },
+            {
+              "name": "Cook",
+              "cosine": 0.9415729550536303,
+              "shared_passages": [
+                "c11p072"
+              ]
+            },
+            {
+              "name": "Hatter",
+              "cosine": 0.9374642664038099,
+              "shared_passages": [
+                "c07p001"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Hatter",
+            "March Hare",
+            "Cheshire Cat"
+          ],
+          "lost": [
+            "Cook"
+          ],
+          "introduced": [
+            "Cheshire Cat"
+          ]
+        },
+        {
+          "name": "Queen of Hearts",
+          "retention": 0.3333333333333333,
+          "high_dim_neighbors": [
+            {
+              "name": "Duchess",
+              "cosine": 0.9817439470524949,
+              "shared_passages": [
+                "c06p002",
+                "c06p043",
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Gryphon",
+              "cosine": 0.9717999657618616,
+              "shared_passages": [
+                "c09p043",
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Mock Turtle",
+              "cosine": 0.9706844200164624,
+              "shared_passages": [
+                "c09p043",
+                "c12p064"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Knave of Hearts",
+            "Duchess",
+            "White Rabbit"
+          ],
+          "lost": [
+            "Gryphon",
+            "Mock Turtle"
+          ],
+          "introduced": [
+            "Knave of Hearts",
+            "White Rabbit"
+          ]
+        },
+        {
+          "name": "King of Hearts",
+          "retention": 0.0,
+          "high_dim_neighbors": [
+            {
+              "name": "Knave of Hearts",
+              "cosine": 0.9900609355782519,
+              "shared_passages": [
+                "c08p011",
+                "c11p001",
+                "c12p045"
+              ]
+            },
+            {
+              "name": "White Rabbit",
+              "cosine": 0.9648295500889804,
+              "shared_passages": [
+                "c08p011",
+                "c11p001"
+              ]
+            },
+            {
+              "name": "Alice",
+              "cosine": 0.9645017658076757,
+              "shared_passages": [
+                "c08p011",
+                "c11p001"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Duchess",
+            "Fish-Footman",
+            "Frog-Footman"
+          ],
+          "lost": [
+            "Knave of Hearts",
+            "White Rabbit",
+            "Alice"
+          ],
+          "introduced": [
+            "Duchess",
+            "Fish-Footman",
+            "Frog-Footman"
+          ]
+        },
+        {
+          "name": "Knave of Hearts",
+          "retention": 0.0,
+          "high_dim_neighbors": [
+            {
+              "name": "King of Hearts",
+              "cosine": 0.9900609355782519,
+              "shared_passages": [
+                "c08p011",
+                "c11p001",
+                "c12p045"
+              ]
+            },
+            {
+              "name": "White Rabbit",
+              "cosine": 0.9646886634667899,
+              "shared_passages": [
+                "c08p011",
+                "c11p001"
+              ]
+            },
+            {
+              "name": "Alice",
+              "cosine": 0.9624652733028669,
+              "shared_passages": [
+                "c08p011",
+                "c11p001"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Queen of Hearts",
+            "Caterpillar",
+            "Frog-Footman"
+          ],
+          "lost": [
+            "King of Hearts",
+            "White Rabbit",
+            "Alice"
+          ],
+          "introduced": [
+            "Queen of Hearts",
+            "Caterpillar",
+            "Frog-Footman"
+          ]
+        },
+        {
+          "name": "Gryphon",
+          "retention": 0.3333333333333333,
+          "high_dim_neighbors": [
+            {
+              "name": "Mock Turtle",
+              "cosine": 0.9853962795415978,
+              "shared_passages": [
+                "c09p043",
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Queen of Hearts",
+              "cosine": 0.9717999657618616,
+              "shared_passages": [
+                "c09p043",
+                "c12p064"
+              ]
+            },
+            {
+              "name": "White Rabbit",
+              "cosine": 0.9516991442534063,
+              "shared_passages": [
+                "c12p064"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Bill",
+            "Mock Turtle",
+            "Mouse"
+          ],
+          "lost": [
+            "Queen of Hearts",
+            "White Rabbit"
+          ],
+          "introduced": [
+            "Bill",
+            "Mouse"
+          ]
+        },
+        {
+          "name": "Mock Turtle",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "Gryphon",
+              "cosine": 0.9853962795415978,
+              "shared_passages": [
+                "c09p043",
+                "c12p064"
+              ]
+            },
+            {
+              "name": "White Rabbit",
+              "cosine": 0.9719562987287071,
+              "shared_passages": [
+                "c10p051",
+                "c12p064"
+              ]
+            },
+            {
+              "name": "Queen of Hearts",
+              "cosine": 0.9706844200164624,
+              "shared_passages": [
+                "c09p043",
+                "c12p064"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "White Rabbit",
+            "Gryphon",
+            "Bill"
+          ],
+          "lost": [
+            "Queen of Hearts"
+          ],
+          "introduced": [
+            "Bill"
+          ]
+        },
+        {
+          "name": "Cook",
+          "retention": 0.0,
+          "high_dim_neighbors": [
+            {
+              "name": "Duchess",
+              "cosine": 0.9539125701576339,
+              "shared_passages": [
+                "c06p043"
+              ]
+            },
+            {
+              "name": "Queen of Hearts",
+              "cosine": 0.9451954032544739,
+              "shared_passages": [
+                "c06p043"
+              ]
+            },
+            {
+              "name": "Dormouse",
+              "cosine": 0.9415729550536303,
+              "shared_passages": [
+                "c11p072"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Cheshire Cat",
+            "Hatter",
+            "March Hare"
+          ],
+          "lost": [
+            "Duchess",
+            "Queen of Hearts",
+            "Dormouse"
+          ],
+          "introduced": [
+            "Cheshire Cat",
+            "Hatter",
+            "March Hare"
+          ]
+        },
+        {
+          "name": "Fish-Footman",
+          "retention": 0.3333333333333333,
+          "high_dim_neighbors": [
+            {
+              "name": "Duchess",
+              "cosine": 0.9524359405333301,
+              "shared_passages": [
+                "c06p002"
+              ]
+            },
+            {
+              "name": "Queen of Hearts",
+              "cosine": 0.9466066782914234,
+              "shared_passages": [
+                "c06p002"
+              ]
+            },
+            {
+              "name": "Alice",
+              "cosine": 0.9431170750473813,
+              "shared_passages": [
+                "c06p004"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Frog-Footman",
+            "King of Hearts",
+            "Duchess"
+          ],
+          "lost": [
+            "Queen of Hearts",
+            "Alice"
+          ],
+          "introduced": [
+            "Frog-Footman",
+            "King of Hearts"
+          ]
+        },
+        {
+          "name": "Frog-Footman",
+          "retention": 0.6666666666666666,
+          "high_dim_neighbors": [
+            {
+              "name": "Fish-Footman",
+              "cosine": 0.9409062520981581,
+              "shared_passages": [
+                "c06p002"
+              ]
+            },
+            {
+              "name": "Duchess",
+              "cosine": 0.9267400903364508,
+              "shared_passages": [
+                "c06p002"
+              ]
+            },
+            {
+              "name": "Queen of Hearts",
+              "cosine": 0.91777377258089,
+              "shared_passages": [
+                "c06p002"
+              ]
+            }
+          ],
+          "projected_neighbors": [
+            "Fish-Footman",
+            "Duchess",
+            "King of Hearts"
+          ],
+          "lost": [
+            "Queen of Hearts"
+          ],
+          "introduced": [
+            "King of Hearts"
+          ]
+        }
+      ]
+    }
+  },
+  "coordinates": {
+    "PCA": [
+      [
+        -0.08741849789647499,
+        0.0008413684799700643,
+        -0.032958483625196815
+      ],
+      [
+        -0.0016153264102839605,
+        0.08025852893902727,
+        -0.10162581660388068
+      ],
+      [
+        -0.014686490487951594,
+        0.151335702091452,
+        -0.07246471396589307
+      ],
+      [
+        -0.25050884841368604,
+        -0.05789378858822233,
+        0.0562193288522356
+      ],
+      [
+        -0.21271787264189135,
+        -0.11209846460266056,
+        0.08953060450976483
+      ],
+      [
+        -0.2002903785708332,
+        -0.03124182696269058,
+        0.04553005888010427
+      ],
+      [
+        -0.2588862102661024,
+        -0.06426791269957222,
+        0.0856245162301804
+      ],
+      [
+        0.002065107724091743,
+        0.118843882195175,
+        -0.06474842042879753
+      ],
+      [
+        -0.03185891830738442,
+        0.04179341474924012,
+        -0.08005333349954263
+      ],
+      [
+        0.1085229562922056,
+        -0.06334680026973331,
+        -0.04722166816602
+      ],
+      [
+        0.1658276036403032,
+        -0.03639378285109423,
+        0.217119366719028
+      ],
+      [
+        0.16043771732824735,
+        0.06279875751610095,
+        0.22372273778465537
+      ],
+      [
+        0.13152211285901597,
+        0.11658360132875889,
+        0.10531031548423359
+      ],
+      [
+        0.07340258997207597,
+        0.08476272516643861,
+        0.12700052329949307
+      ],
+      [
+        0.05772245155531034,
+        -0.008621834978540143,
+        -0.10643484260177448
+      ],
+      [
+        0.036958493633577255,
+        -0.02589896906523151,
+        -0.0026142937606302165
+      ],
+      [
+        0.006161321241138891,
+        -0.015121987077980225,
+        -0.04735437594351682
+      ],
+      [
+        0.019776210864751096,
+        0.1563972272300467,
+        -0.11836916301024437
+      ],
+      [
+        -0.014684836998015852,
+        0.1301854254437806,
+        -0.12902064310632613
+      ],
+      [
+        0.041686819159071964,
+        -0.008774251064502312,
+        0.031161313101962282
+      ],
+      [
+        0.09901206039746253,
+        -0.17688913722685706,
+        -0.05477603364803345
+      ],
+      [
+        0.1695719353253727,
+        -0.3432518777529056,
+        -0.12357697650180079
+      ]
+    ],
+    "UMAP": [
+      [
+        2.7586851119995117,
+        8.240492820739746,
+        6.616308689117432
+      ],
+      [
+        2.8985755443573,
+        7.354872226715088,
+        6.679112911224365
+      ],
+      [
+        3.005667209625244,
+        6.855356693267822,
+        7.5783538818359375
+      ],
+      [
+        2.8071389198303223,
+        9.055554389953613,
+        7.040648460388184
+      ],
+      [
+        2.5242726802825928,
+        9.572380065917969,
+        6.7674994468688965
+      ],
+      [
+        2.4946281909942627,
+        8.979588508605957,
+        7.41084623336792
+      ],
+      [
+        2.356736421585083,
+        9.449529647827148,
+        7.4644775390625
+      ],
+      [
+        3.3044490814208984,
+        6.919500350952148,
+        7.001643180847168
+      ],
+      [
+        2.4629085063934326,
+        7.670748710632324,
+        7.088052749633789
+      ],
+      [
+        3.0795204639434814,
+        5.165821552276611,
+        6.069490432739258
+      ],
+      [
+        1.6227115392684937,
+        4.9647626876831055,
+        6.926995277404785
+      ],
+      [
+        1.3185652494430542,
+        5.31884765625,
+        6.807755470275879
+      ],
+      [
+        1.6527583599090576,
+        5.787874221801758,
+        7.326279163360596
+      ],
+      [
+        1.6193654537200928,
+        5.59751033782959,
+        6.613467216491699
+      ],
+      [
+        2.941300630569458,
+        5.969212532043457,
+        6.684282302856445
+      ],
+      [
+        3.092782974243164,
+        6.63130521774292,
+        5.740428447723389
+      ],
+      [
+        3.289811849594116,
+        7.153891563415527,
+        5.8558030128479
+      ],
+      [
+        2.3548996448516846,
+        6.376430988311768,
+        7.4568305015563965
+      ],
+      [
+        2.2480087280273438,
+        7.074486255645752,
+        7.331065654754639
+      ],
+      [
+        2.486994743347168,
+        5.460268497467041,
+        6.120316982269287
+      ],
+      [
+        3.5642123222351074,
+        5.143652439117432,
+        6.283616065979004
+      ],
+      [
+        3.7818925380706787,
+        5.360752582550049,
+        6.022586345672607
+      ]
+    ],
+    "PCA radial sphere": [
+      [
+        -0.9356684928532003,
+        0.00900543931239892,
+        -0.3527653236141717
+      ],
+      [
+        -0.01247296900985086,
+        0.6197274667580823,
+        -0.7847179697124879
+      ],
+      [
+        -0.08719539435157973,
+        0.8984975841684445,
+        -0.430231396398893
+      ],
+      [
+        -0.9518311697219087,
+        -0.2199727189698342,
+        0.21361045680125598
+      ],
+      [
+        -0.8290672945627575,
+        -0.4369034421908954,
+        0.3489452726261477
+      ],
+      [
+        -0.9640350799861319,
+        -0.15037276063782026,
+        0.2191446951543501
+      ],
+      [
+        -0.9240987333925512,
+        -0.22940540812279034,
+        0.30563816788205367
+      ],
+      [
+        0.015257176039679979,
+        0.8780278194389345,
+        -0.47836635215136525
+      ],
+      [
+        -0.33269113924909216,
+        0.4364334856532683,
+        -0.8359679530135589
+      ],
+      [
+        0.8084348090200031,
+        -0.47189792950533815,
+        -0.35177479115673715
+      ],
+      [
+        0.6016619771122221,
+        -0.13204529803300125,
+        0.7877606899082917
+      ],
+      [
+        0.5681719289855337,
+        0.22239465750324408,
+        0.7922886313881277
+      ],
+      [
+        0.6419145572263522,
+        0.5690047795006488,
+        0.5139837177638164
+      ],
+      [
+        0.4332682572438074,
+        0.5003229208406639,
+        0.7496369735721289
+      ],
+      [
+        0.4755275610995731,
+        -0.07102817099893258,
+        -0.8768286819893828
+      ],
+      [
+        0.8175694759489726,
+        -0.5729185495548158,
+        -0.05783154478767204
+      ],
+      [
+        0.1230034177551949,
+        -0.30189240603491696,
+        -0.9453735422567049
+      ],
+      [
+        0.10031779927305087,
+        0.7933484202522443,
+        -0.6004453540766889
+      ],
+      [
+        -0.07986291518944134,
+        0.7080083757499509,
+        -0.7016737522847498
+      ],
+      [
+        0.7898112919898265,
+        -0.16623965822514816,
+        0.5903918182686367
+      ],
+      [
+        0.47152038438532506,
+        -0.8423906506336443,
+        -0.2608572767513698
+      ],
+      [
+        0.4215029588800535,
+        -0.8532171425440805,
+        -0.3071738324211132
+      ]
+    ]
+  },
+  "character_order": [
+    "Alice",
+    "White Rabbit",
+    "Mouse",
+    "Dodo",
+    "Duck",
+    "Lory",
+    "Eaglet",
+    "Bill",
+    "Caterpillar",
+    "Duchess",
+    "Cheshire Cat",
+    "Hatter",
+    "March Hare",
+    "Dormouse",
+    "Queen of Hearts",
+    "King of Hearts",
+    "Knave of Hearts",
+    "Gryphon",
+    "Mock Turtle",
+    "Cook",
+    "Fish-Footman",
+    "Frog-Footman"
+  ],
+  "tie_note": "Exact distance ties use roster order; shared evidence can create identical or nearly identical vectors."
+}
