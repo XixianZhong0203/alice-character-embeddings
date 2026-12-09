@@ -1,5 +1,17 @@
 # Alice Character Embeddings
 
+## 三书合并版
+
+下载仓库后，用浏览器打开 [Fictional Worlds in 3D](fiction_3d.html)。这个独立页面内置三本书的 113 个角色条目、精选视图、跨书搜索、原文示例以及 UMAP / PCA 切换。打开页面和运行本地角色扫描都不需要联网或凭据。单独版本见 [两本爱丽丝](alice_two_books.html) 和 [1984](1984_3d.html)。
+
+[选文对照](data/authority_sampling_comparison.json) 记录了更换红心王后、镜中红后和 Big Brother 的样本前后的余弦相似度和投影排名。
+
+```bash
+python3 scan_characters.py --auto "/path/to/book.epub" -o characters.json
+```
+
+重算三书坐标时，用 `python build_combined_map.py /path/to/1984.txt`。此命令需要本地的 `data/looking_glass.epub` 和已生成的片段向量缓存。新版没有提交整本书稿、新增原始缓存或 API 调用日志。下文的复现步骤适用于最早的单书原型。
+
 使用 Project Gutenberg 英文版《爱丽丝梦游仙境》，以**故事人物**为单位构建语义向量，并检查从高维空间降到三维时产生的失真。
 
 这是一个图书馆工作的技术原型：先验证“原文证据 → 片段 embedding → 人物向量 → 三维布局 → 失真评估”的流程。未训练新模型，未使用模拟向量，也不是面向读者的完整产品。

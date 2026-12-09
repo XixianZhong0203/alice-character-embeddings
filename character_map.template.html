@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<style>
+:root { color-scheme: light; --ink:#182837; --muted:#51626e; --line:#d9e2e5; --paper:#fff; --blue:#2554bc; --rose:#a32c59; }
+* { box-sizing:border-box }
+body { margin:0; background:#f4f7f6; color:var(--ink); font:16px/1.5 system-ui,sans-serif }
+main { max-width:1500px; margin:auto; padding:24px clamp(12px,3vw,40px) 48px }
+h1,h2,h3,p { margin:0 0 .65rem }
+h1 { font:700 clamp(2rem,5vw,3.3rem)/1.1 Georgia,serif }
+h2 { font-size:1.15rem }
+h3 { font-size:.98rem }
+p,small { color:var(--muted) }
+.workspace { display:grid; grid-template-columns: minmax(250px,320px) minmax(0,1fr); gap:16px; align-items:start }
+.card { background:var(--paper); border:1px solid var(--line); border-radius:12px; padding:16px }
+label { cursor:pointer }
+#book-scope { display:block; width:100%; margin:.35rem 0 .75rem }
+input[type=search] { width:100%; margin:.35rem 0 .75rem; padding:.55rem; border:1px solid #8797a0; border-radius:6px; font:inherit }
+input[type=checkbox] { accent-color:var(--blue); flex:none }
+button,select { background:white; border:1px solid #8797a0; color:var(--ink); border-radius:6px; padding:.35rem .55rem; font:inherit; cursor:pointer }
+.actions,.plotbar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:.75rem }
+.books { max-height:490px; overflow:auto; padding-right:4px }
+fieldset { border:0; padding:0; margin:0 0 10px; min-width:0 }
+legend { font-weight:700; padding:0; margin:8px 0 4px }
+.option,.book-toggle { display:flex; gap:7px; align-items:baseline; padding:3px 0 }
+.book-toggle { color:var(--muted); font-size:.9rem }
+.dot { display:inline-block; width:.7rem; height:.7rem; border-radius:50%; margin-right:.35rem }
+#plot { height:clamp(350px,65vh,720px); width:100% }
+#evidence { border-top:1px solid var(--line); padding-top:12px }
+#evidence blockquote { margin:.6rem 0; border-left:3px solid var(--line); padding-left:12px }
+.method { margin-top:16px }
+@media (max-width:760px) { .workspace { grid-template-columns:1fr } .books { max-height:245px } }
+</style>
+<!-- PLOTLY -->
+</head>
+<body>
+<main>
+<header>
+<h1>{{TITLE}}</h1>
+<p>{{SUBTITLE}}</p>
+</header>
+<div class="workspace">
+<aside class="card" aria-labelledby="filters-heading">
+<h2 id="filters-heading">Characters</h2>
+<label for="book-scope">Book</label>
+<select id="book-scope"><option value="">All books</option></select>
+<label for="search">Search characters</label>
+<input id="search" type="search" placeholder="Name or description">
+<label class="book-toggle"><input id="full-cast" type="checkbox"> Browse the full cast</label>
+<div class="actions"><button id="restore" type="button">Reset to featured</button><button id="all" type="button">Select listed</button><button id="none" type="button">Clear listed</button></div>
+<p id="count" aria-live="polite"></p>
+<div class="books" id="books"></div>
+</aside>
+<section class="card" aria-label="Character map">
+<div class="plotbar">
+<label for="method">Projection</label>
+<select id="method"><option>UMAP</option><option>PCA</option></select>
+<label><input id="labels" type="checkbox" checked> Show labels</label>
+</div>
+<p id="empty" hidden>No visible characters. Change the search or select characters to show them.</p>
+<div id="plot" aria-label="Three-dimensional character map"></div>
+<section id="evidence" aria-live="polite"><p>Select a point to read its source passages.</p></section>
+</section>
+</div>
+<section class="card method">
+<h2>How the map works</h2>
+<p>Each point starts as a 3,072-number embedding of its source text. UMAP compares those vectors using cosine distance, builds a graph from nearby points, then places the graph in three dimensions so many of those neighbors stay close.</p>
+<p>PCA instead projects the same points onto three directions that capture the most variation. Each projection uses a shared coordinate system for all characters. Filtering hides points without moving the others.</p>
+<p id="quality"></p>
+<p>Nearby points share features of their source passages. Several verse characters draw on the same passage and may overlap. Choose a single character from the list to inspect that point.</p>
+</section>
+</main>
+<script>
+const data = /* MAP_DATA */;
+const featuredIds = data.records.filter(record => record.featured).map(record => record.id);
+const selected = new Set(featuredIds);
+const searchHidden = new Set();
+const colors = ["#2554bc", "#a32c59", "#1b785d"];
+const symbols = ["circle", "diamond", "square"];
+const el = id => document.getElementById(id);
+const plot = el("plot");
+let drawing = Promise.resolve();
+
+function normalize(value) {
+  return value.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "")
+    .replace(/['’‘]/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+}
+
+function searchTerms() {
+  return normalize(el("search").value).split(/\s+/).filter(Boolean);
+}
+
+function matches() {
+  const terms = searchTerms();
+  const book = el("book-scope").value;
+  return data.records.filter(record => {
+    if (book && record.book !== book) return false;
+    const searchable = normalize(record.label + " " + data.books[record.book]);
+    return terms.every(term => searchable.includes(term));
+  });
+}
+
+function listedRecords() {
+  if (searchTerms().length || el("full-cast").checked) return matches();
+  return matches().filter(record => record.featured || selected.has(record.id));
+}
+
+function isVisible(record) {
+  return searchTerms().length ? !searchHidden.has(record.id) : selected.has(record.id);
+}
+
+function setVisible(record, shown) {
+  if (searchTerms().length) {
+    if (shown) searchHidden.delete(record.id);
+    else searchHidden.add(record.id);
+  } else if (shown) {
+    selected.add(record.id);
+  } else {
+    selected.delete(record.id);
+  }
+}
+
+function make(tag, text) {
+  const element = document.createElement(tag);
+  if (text) element.textContent = text;
+  return element;
+}
+
+function showEvidence(record) {
+  const panel = el("evidence");
+  panel.replaceChildren(make("h2", record.label), make("p", data.books[record.book] + " · " + record.role));
+  for (const passage of record.evidence) {
+    panel.append(make("h3", passage.location || "Chapter " + passage.chapter), make("blockquote", passage.text));
+  }
+}
+
+function updatePlot() {
+  const method = el("method").value;
+  const points = data.layouts[method];
+  const visible = matches().filter(isVisible);
+  el("count").textContent = visible.length + " of " + data.records.length + " entries shown";
+  el("empty").hidden = visible.length > 0;
+  const traces = Object.keys(data.books).map((book, index) => {
+    const group = visible.filter(record => record.book === book);
+    const coordinates = axis => group.map(record => points[record.id][axis]);
+    return {
+      type:"scatter3d", mode:el("labels").checked ? "markers+text" : "markers",
+      x:coordinates(0), y:coordinates(1), z:coordinates(2),
+      marker:{size:6,color:colors[index % colors.length],symbol:symbols[index % symbols.length]},
+      text:group.map(record => record.label), textposition:"top center",
+      customdata:group.map(record => record.id), name:data.books[book],
+      hovertemplate:"%{text}<extra>%{fullData.name}</extra>",
+    };
+  });
+  const axis = index => {
+    const values = points.map(point => point[index]);
+    const min = Math.min(...values), max = Math.max(...values);
+    const pad = Math.max((max - min) * .08, .01);
+    return {title:{text:"Axis " + (index + 1)}, range:[min - pad, max + pad]};
+  };
+  drawing = drawing.catch(console.error).then(() => Plotly.react(plot, traces, {
+    margin:{l:0,r:0,t:10,b:10}, showlegend:false, uirevision:method,
+    scene:{xaxis:axis(0),yaxis:axis(1),zaxis:axis(2),aspectmode:"data",uirevision:method},
+  }, {responsive:true,displaylogo:false,locale:"en"}));
+}
+
+function renderFilters(focusKey) {
+  const narrowed = listedRecords();
+  const groups = el("books");
+  groups.replaceChildren();
+  for (const [index, [book, title]] of Object.entries(data.books).entries()) {
+    const rows = narrowed.filter(record => record.book === book)
+      .sort((a,b) => a.name.localeCompare(b.name, "en"));
+    const field = make("fieldset");
+    const legend = make("legend");
+    const dot = make("span");
+    dot.className = "dot";
+    dot.style.background = colors[index % colors.length];
+    legend.append(dot, document.createTextNode(title));
+    field.append(legend);
+    const toggle = make("input");
+    toggle.type = "checkbox";
+    toggle.id = book + "-toggle";
+    toggle.disabled = !rows.length;
+    toggle.checked = rows.length > 0 && rows.every(isVisible);
+    toggle.indeterminate = !toggle.checked && rows.some(isVisible);
+    toggle.addEventListener("change", () => {
+      for (const record of rows) setVisible(record, toggle.checked);
+      refresh(toggle.id);
+    });
+    const bookLabel = make("label");
+    bookLabel.className = "book-toggle";
+    bookLabel.append(toggle, document.createTextNode("Select listed characters"));
+    field.append(bookLabel);
+    if (!rows.length) field.append(make("p", "No listed characters in this book."));
+    for (const record of rows) {
+      const label = make("label");
+      label.className = "option";
+      const checkbox = make("input");
+      checkbox.type = "checkbox";
+      checkbox.id = "character-" + record.id;
+      checkbox.checked = isVisible(record);
+      checkbox.addEventListener("change", () => {
+        setVisible(record, checkbox.checked);
+        if (checkbox.checked) showEvidence(record);
+        refresh(checkbox.id);
+      });
+      label.append(checkbox, document.createTextNode(record.label));
+      field.append(label);
+    }
+    groups.append(field);
+  }
+  if (focusKey) el(focusKey)?.focus({preventScroll:true});
+}
+
+function refresh(focusKey) {
+  const scroll = el("books").scrollTop;
+  renderFilters(focusKey);
+  el("books").scrollTop = scroll;
+  updatePlot();
+}
+
+for (const [id, title] of Object.entries(data.books)) {
+  const option = make("option", title);
+  option.value = id;
+  el("book-scope").append(option);
+}
+el("method").value = data.defaultMethod;
+el("book-scope").addEventListener("change", () => refresh());
+el("method").addEventListener("change", updatePlot);
+el("labels").addEventListener("change", updatePlot);
+el("search").addEventListener("input", () => {
+  searchHidden.clear();
+  refresh();
+});
+el("full-cast").addEventListener("change", () => refresh());
+el("restore").addEventListener("click", () => {
+  selected.clear();
+  for (const id of featuredIds) selected.add(id);
+  el("search").value = "";
+  el("book-scope").value = "";
+  el("full-cast").checked = false;
+  searchHidden.clear();
+  refresh();
+});
+el("all").addEventListener("click", () => {
+  for (const record of listedRecords()) setVisible(record, true);
+  refresh();
+});
+el("none").addEventListener("click", () => {
+  for (const record of listedRecords()) setVisible(record, false);
+  refresh();
+});
+const percent = score => (100 * score).toFixed(1) + "%";
+el("quality").textContent = "Across all entries, the share of original top-three neighbors kept in 3D is "
+  + percent(data.scores.UMAP) + " for UMAP and " + percent(data.scores.PCA)
+  + " for PCA. The map opens with " + data.defaultMethod + ".";
+refresh();
+drawing.then(() => plot.on("plotly_click", event => {
+  const id = event.points[0]?.customdata;
+  if (data.records[id]) showEvidence(data.records[id]);
+}));
+</script>
+</body>
+</html>

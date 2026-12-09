@@ -1,0 +1,172 @@
+{
+  "before": {
+    "Queen of Hearts": {
+      "cosine": 0.7760616996713591,
+      "cosine_rank": 2,
+      "among": 84,
+      "projections": {
+        "PCA": {
+          "distance": 0.4020588011784123,
+          "rank": 72
+        },
+        "UMAP": {
+          "distance": 1.773171503034764,
+          "rank": 20
+        }
+      }
+    },
+    "Red Queen": {
+      "cosine": 0.732658778173833,
+      "cosine_rank": 34,
+      "among": 84,
+      "projections": {
+        "PCA": {
+          "distance": 0.2988623398970982,
+          "rank": 34
+        },
+        "UMAP": {
+          "distance": 2.6850288935614812,
+          "rank": 60
+        }
+      }
+    },
+    "White Queen": {
+      "cosine": 0.6966952373563828,
+      "cosine_rank": 77,
+      "among": 84,
+      "projections": {
+        "PCA": {
+          "distance": 0.3079746952534242,
+          "rank": 37
+        },
+        "UMAP": {
+          "distance": 3.067273049993614,
+          "rank": 76
+        }
+      }
+    }
+  },
+  "after": {
+    "Queen of Hearts": {
+      "cosine": 0.8637039760516906,
+      "cosine_rank": 5,
+      "among": 84,
+      "projections": {
+        "PCA": {
+          "distance": 0.2603217940643759,
+          "rank": 27
+        },
+        "UMAP": {
+          "distance": 1.6017954715852483,
+          "rank": 5
+        }
+      }
+    },
+    "Red Queen": {
+      "cosine": 0.8602325062286983,
+      "cosine_rank": 6,
+      "among": 84,
+      "projections": {
+        "PCA": {
+          "distance": 0.31123136180080596,
+          "rank": 59
+        },
+        "UMAP": {
+          "distance": 2.15398560685348,
+          "rank": 21
+        }
+      }
+    },
+    "White Queen": {
+      "cosine": 0.792675165843903,
+      "cosine_rank": 66,
+      "among": 84,
+      "projections": {
+        "PCA": {
+          "distance": 0.2970610237136567,
+          "rank": 54
+        },
+        "UMAP": {
+          "distance": 2.296028502193045,
+          "rank": 33
+        }
+      }
+    }
+  },
+  "passages": {
+    "Queen of Hearts": [
+      {
+        "chapter": 8,
+        "source": "OEBPS/8620333367427747180_11-h-8.htm.xhtml",
+        "text": "When the procession came opposite to Alice, they all stopped and looked at her, and the Queen said severely “Who is this?” She said it to the Knave of Hearts, who only bowed and smiled in reply."
+      },
+      {
+        "chapter": 8,
+        "source": "OEBPS/8620333367427747180_11-h-8.htm.xhtml",
+        "text": "The Queen turned crimson with fury, and, after glaring at her for a moment like a wild beast, screamed “Off with her head! Off—”"
+      },
+      {
+        "chapter": 9,
+        "source": "OEBPS/8620333367427747180_11-h-9.htm.xhtml",
+        "text": "The other guests had taken advantage of the Queen’s absence, and were resting in the shade: however, the moment they saw her, they hurried back to the game, the Queen merely remarking that a moment’s delay would cost them their lives."
+      },
+      {
+        "chapter": 12,
+        "source": "OEBPS/8620333367427747180_11-h-12.htm.xhtml",
+        "text": "“No, no!” said the Queen. “Sentence first—verdict afterwards.”"
+      }
+    ],
+    "Red Queen": [
+      {
+        "chapter": 2,
+        "source": "OEBPS/2511169363112253195_12-h-4.htm.xhtml",
+        "text": "“Where do you come from?” said the Red Queen. “And where are you going? Look up, speak nicely, and don’t twiddle your fingers all the time.”"
+      },
+      {
+        "chapter": 2,
+        "source": "OEBPS/2511169363112253195_12-h-4.htm.xhtml",
+        "text": "“A slow sort of country!” said the Queen. “Now, here, you see, it takes all the running you can do, to keep in the same place. If you want to get somewhere else, you must run at least twice as fast as that!”"
+      },
+      {
+        "chapter": 9,
+        "source": "OEBPS/2511169363112253195_12-h-11.htm.xhtml",
+        "text": "“Speak when you’re spoken to!” The Queen sharply interrupted her."
+      },
+      {
+        "chapter": 9,
+        "source": "OEBPS/2511169363112253195_12-h-11.htm.xhtml",
+        "text": "“So you did, you know,” the Red Queen said to Alice. “Always speak the truth—think before you speak—and write it down afterwards.”"
+      }
+    ],
+    "Big Brother": [
+      {
+        "chapter": 1,
+        "source": "1984.txt",
+        "text": "It was one of those pictures which are so contrived that the eyes follow you about when you move. BIG BROTHER IS WATCHING YOU, the caption beneath it ran.",
+        "location": "Part One · Chapter 1"
+      },
+      {
+        "chapter": 1,
+        "source": "1984.txt",
+        "text": "But in the same moment, drawing a deep sigh of relief from everybody, the hostile figure melted into the face of Big Brother, black-haired, black-moustachio'd, full of power and mysterious calm, and so vast that it almost filled up the screen.",
+        "location": "Part One · Chapter 1"
+      },
+      {
+        "chapter": 20,
+        "source": "1984.txt",
+        "text": "At the apex of the pyramid comes Big Brother. Big Brother is infallible and all-powerful. Every success, every achievement, every victory, every scientific discovery, all knowledge, all wisdom, all happiness, all virtue, are held to issue directly from his leadership and inspiration.",
+        "location": "Part Two · Chapter 9 · Goldstein’s book"
+      },
+      {
+        "chapter": 4,
+        "source": "1984.txt",
+        "text": "The reporting of Big Brother's Order for the Day in 'The Times' of December 3rd 1983 is extremely unsatisfactory and makes references to non-existent persons. Rewrite it in full and submit your draft to higher authority before filing.",
+        "location": "Part One · Chapter 4"
+      }
+    ]
+  },
+  "projection_neighbor_retention": {
+    "PCA": 0.16519174041297932,
+    "UMAP": 0.3303834808259587
+  }
+}
